@@ -1,0 +1,143 @@
+/* ========== Цветовая палитра ========== */
+:root {
+  /* Основные цвета */
+  --color-primary: #1B84FF;
+  --color-primary-hover: #0B6FDF;
+  --color-primary-light: #EFF6FF;
+  
+  /* Цвета статусов */
+  --color-success: #22C55E;
+  --color-success-light: #D1FAE5;
+  --color-success-dark: #065F46;
+  
+  --color-warning: #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-warning-dark: #92400E;
+  
+  --color-error: #EF4444;
+  --color-error-light: #FEE2E2;
+  --color-error-dark: #991B1B;
+  
+  --color-info: #3B82F6;
+  --color-info-light: #DBEAFE;
+  --color-info-dark: #1D4ED8;
+  
+  /* Нейтральные цвета */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #252F4A;
+  --color-gray-900: #1F2937;
+  
+  /* Градиент прогресса */
+  --gradient-progress: linear-gradient(
+    to right,
+    #B91C1C 0%,
+    #DC2626 25%,
+    #EA580C 50%,
+    #16A34A 75%,
+    #22C55E 100%
+  );
+  
+  /* Фоны */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: rgba(219, 223, 233, 0.08);
+  --bg-tertiary: rgba(219, 223, 233, 0.2);
+  
+  /* Границы */
+  --border-color: #DBDFE9;
+  --border-light: #E5E7EB;
+  
+  /* Тени */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  
+  /* Скругления */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+  
+  /* Отступы */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  
+  /* Шрифты */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 15px;
+  --font-size-xl: 16px;
+  --font-size-2xl: 18px;
+  --font-size-3xl: 20px;
+  --font-size-4xl: 24px;
+  --font-size-5xl: 28px;
+  --font-size-6xl: 32px;
+  
+  /* Контейнеры */
+  --container-max-width: 1440px;
+  --container-padding-desktop: 40px;
+  --container-padding-tablet: 20px;
+  --container-padding-mobile: 16px;
+  
+  /* Анимации */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+    --figma-color-primary: #1B84FF;
+  --figma-color-primary-hover: #0B6FDF;
+  --figma-color-success: #22C55E;
+  --figma-color-warning: #F59E0B;
+  --figma-color-error: #EF4444;
+  
+  /* Цвета секторов */
+  --sector-color-1: #4BC0C0;
+  --sector-color-2: #FFCD56;
+  --sector-color-3: #FF6384;
+  --sector-color-4: #7A63FF;
+  --sector-color-5: #36A2EB;
+  --sector-color-6: #9966FF;
+  
+  /* Цвета текста */
+  --text-primary: #252F4A;
+  --text-secondary: #3C3C3C;
+  --text-tertiary: #99A1B7;
+  --text-inverse: #FFFFFF;
+  
+  /* Цвета границ */
+  --border-figma: #DBDFE9;
+  --border-light-figma: #E5E7EB;
+  
+  /* Фоны */
+  --bg-sector: rgba(219, 223, 233, 0.2);
+  --bg-hover: rgba(27, 132, 255, 0.05);
+  --bg-active: #EFF6FF;
+  
+  /* Скругления из Figma */
+  --radius-figma-sm: 2px;
+  --radius-figma-md: 5px;
+  --radius-figma-lg: 8px;
+  --radius-figma-xl: 10px;
+  --radius-figma-2xl: 15px;
+  --radius-figma-full: 50%;
+}

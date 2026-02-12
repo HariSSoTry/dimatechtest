@@ -1,0 +1,123 @@
+/* ========== Оверлей модального окна ========== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* ========== Базовое модальное окно ========== */
+.modal {
+  position: relative;
+  width: 390px;
+  background: var(--color-white);
+  border-radius: 15px;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+  box-sizing: border-box;
+}
+
+.modal-title {
+  width: 350px;
+  height: 24px;
+  font-weight: 500;
+  font-size: var(--font-size-3xl);
+  line-height: 24px;
+  color: var(--color-gray-800);
+  margin: 0;
+}
+
+/* ========== Модальное окно предупреждения ========== */
+.warning-modal,
+.confirm-modal {
+  width: 350px;
+  height: auto;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.warning-icon,
+.confirm-icon {
+  margin-bottom: 15px;
+}
+
+.warning-title,
+.confirm-title {
+  font-weight: 600;
+  font-size: var(--font-size-3xl);
+  line-height: 24px;
+  color: var(--color-gray-800);
+  margin: 0 0 10px 0;
+}
+
+.warning-message,
+.confirm-message {
+  font-weight: 400;
+  font-size: var(--font-size-xl);
+  line-height: 24px;
+  color: var(--color-gray-500);
+  margin: 0 0 25px 0;
+}
+
+.warning-actions,
+.confirm-actions {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.confirm-actions {
+  gap: 15px;
+}
+
+.warning-btn {
+  width: 200px;
+  margin-top: 0;
+}
+
+.delete-btn {
+  background: var(--color-error);
+}
+
+.delete-btn:hover:not(:disabled) {
+  background: #E55373;
+}
+
+.cancel-btn {
+  background: var(--color-gray-200);
+  color: var(--color-gray-800);
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background: var(--color-gray-300);
+}
+
+/* ========== Адаптивность ========== */
+@media (max-width: 480px) {
+  .modal {
+    width: 320px;
+  }
+  
+  .warning-modal,
+  .confirm-modal {
+    width: 300px;
+    padding: 20px;
+  }
+  
+  .confirm-actions {
+    flex-direction: column;
+  }
+}

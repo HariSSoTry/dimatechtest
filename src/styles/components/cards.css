@@ -1,0 +1,167 @@
+/* ========== Карточки настроек ========== */
+.settings-card {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4) var(--space-5);
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.settings-title {
+  font-weight: 600;
+  font-size: var(--font-size-md);
+  line-height: 20px;
+  color: var(--color-gray-800);
+  margin: 0 0 var(--space-3) 0;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.settings-group {
+  margin-bottom: var(--space-4);
+}
+
+.settings-group:last-child {
+  margin-bottom: 0;
+}
+
+.settings-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-1);
+}
+
+.settings-label {
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+  color: var(--color-gray-500);
+}
+
+.settings-value {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-full);
+}
+
+/* ========== Элементы секторов (для круговой диаграммы) ========== */
+.sector-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  gap: 25px;
+  width: 541px;
+  height: 60px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-lg);
+  box-sizing: border-box;
+}
+
+.sector-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 25px;
+  width: 253px;
+  height: 24px;
+  margin: 0 auto;
+}
+
+.sector-name {
+  width: 100px;
+  height: 24px;
+  font-weight: 400;
+  font-size: var(--font-size-xl);
+  line-height: 24px;
+  color: var(--color-gray-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sector-divider {
+  width: 0px;
+  height: 16px;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.sector-value {
+  width: 33px;
+  height: 24px;
+  font-weight: 400;
+  font-size: var(--font-size-xl);
+  line-height: 24px;
+  color: var(--color-gray-800);
+}
+
+.sector-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.sector-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0px;
+  gap: 20px;
+  width: 69px;
+  height: 24px;
+  margin: 0 auto;
+}
+
+/* ========== Адаптивность ========== */
+@media (max-width: 768px) {
+  .settings-card {
+    padding: var(--space-3) var(--space-4);
+  }
+  
+  .settings-title {
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--space-2);
+  }
+  
+  .settings-label {
+    font-size: var(--font-size-md);
+  }
+  
+  .settings-value {
+    font-size: var(--font-size-xs);
+  }
+}
+
+@media (max-width: 480px) {
+  .settings-card {
+    padding: var(--space-3) var(--space-3);
+  }
+  
+  .sector-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    height: auto;
+    width: 100%;
+  }
+  
+  .sector-info {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .sector-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

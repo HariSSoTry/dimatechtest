@@ -1,0 +1,80 @@
+/* ========== Базовые стили ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg-primary);
+  color: var(--color-gray-800);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========== Контейнеры ========== */
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding-desktop);
+  width: 100%;
+}
+
+/* ========== Заголовки страниц ========== */
+.page-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0 var(--space-2) var(--space-6);
+  gap: var(--space-2);
+  width: 100%;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: var(--space-8);
+}
+
+.page-title {
+  font-weight: 600;
+  font-size: var(--font-size-6xl);
+  line-height: 39px;
+  color: var(--color-gray-800);
+  margin: 0;
+}
+
+/* ========== Адаптивность ========== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--container-padding-tablet);
+  }
+  
+  .page-title {
+    font-size: var(--font-size-5xl);
+    line-height: 34px;
+  }
+  
+  .page-header {
+    padding: var(--space-2) 0 var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 var(--container-padding-mobile);
+  }
+  
+  .page-title {
+    font-size: var(--font-size-4xl);
+    line-height: 30px;
+  }
+  
+  .page-header {
+    padding: var(--space-1) 0 var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+}
